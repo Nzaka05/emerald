@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emerald Pearland Events - Creating Moments, Delivering Excellence</title>
+    <meta name="description" content="Professional event management services for corporate functions, weddings, parties, and special occasions in Nairobi. Creating unforgettable moments with elegance and excellence.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Favicon -->
+    <!-- Use site logo as favicon; browsers support JPG/PNG as favicons -->
+    <link rel="icon" type="image/jpeg" href="images/emerald logo.jpg">
+    <link rel="shortcut icon" href="images/emerald logo.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <img src="images/emerald logo.jpg" alt="Emerald Pearland Events" class="logo">
+                    <span class="brand-text">Emerald Pearland Events</span>
+                </div>
+                <ul class="nav-menu" role="menu" aria-hidden="true">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#" class="nav-link btn-book-main">Book Now</a></li>
+                </ul>
+                <div class="hamburger" role="button" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false" tabindex="0">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="images/emerald logo.jpg" alt="Emerald Pearland Events" class="hero-logo-img">
+                </div>
+                <h1 class="hero-title fade-in-up">Emerald Pearland Events</h1>
+                <p class="hero-tagline fade-in-up">Creating Moments, Delivering Excellence</p>
+                <button class="hero-cta fade-in-up" id="heroBookBtn">
+                    <i class="fas fa-calendar-check"></i>
+                    Book Your Event Now
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        Emerald Pearland Events is your trusted partner in creating unforgettable moments. 
+                        From corporate functions to private parties, we deliver excellence, elegance, 
+                        and personalized service for every occasion.
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Professional Team</h3>
+                        <p>Experienced professionals dedicated to making your event perfect</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Reliable Services</h3>
+                        <p>Consistent, dependable service you can trust for any occasion</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Elegant Presentation</h3>
+                        <p>Sophisticated style and attention to detail in every aspect</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: var(--pure-white);">Services & Rate Card</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" style="color: var(--pure-white);">Professional event services tailored to your needs</p>
+            </div>
+            
+            <div class="rate-card">
+                <div class="table-wrapper">
+                    <table class="rate-table">
+                        <thead>
+                            <tr>
+                                <th>Service Category</th>
+                                <th>Company Uniform</th>
+                                <th>Catered Uniform</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="servicesTableBody">
+                            <!-- Services will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="services-note">
+                <p><i class="fas fa-info-circle"></i> All rates are in KES. Payment terms: Due on receipt.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Portfolio</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Moments we've created and delivered with excellence</p>
+            </div>
+            
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Example gallery items: copy a block and change the src/alt to add more images. -->
+                <div class="gallery-item" data-categories="weddings">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Elegant Wedding Setup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus gallery-icon" title="View"></i>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-categories="corporate">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Corporate Event" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus gallery-icon" title="View"></i>
+                    </div>
+                </div>
+
+                <!-- To add more images: duplicate a .gallery-item, change its img src and alt. The lightbox supports click/keyboard/swipe/zoom. -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Ready to create your unforgettable moment?</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <p><a href="tel:+254722446937">0722446937</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:emeraldpearlandevents@gmail.com">emeraldpearlandevents@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>P.O. Box, Nairobi</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Accounts</h3>
+                            <p>0743975967</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send us a message</h3>
+                        <div class="form-group">
+                            <input type="text" id="contactName" name="name" required>
+                            <label for="contactName">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" name="email" required>
+                            <label for="contactEmail">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" name="message" required></textarea>
+                            <label for="contactMessage">Your Message</label>
+                        </div>
+                        <button type="submit" class="form-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/emerald logo.jpg" alt="Emerald Pearland Events" class="footer-logo">
+                    <h3>Emerald Pearl and Events</h3>
+                    <p>Creating Moments, Delivering Excellence</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                        <div class="social-links">
+                        <a href="https://www.instagram.com/emerald.pearland.events/" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="mailto:emeraldpearlandevents@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Emerald Pearland Events. All rights reserved.</p>
+                <p>Payment terms: Due on receipt</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Chat with us</span>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModalOverlay" aria-hidden="true">
+        <div class="booking-modal" id="bookingModal" role="dialog" aria-modal="false" aria-labelledby="modalTitle" tabindex="-1">
+            <div class="modal-header">
+                <h3 id="modalTitle">Book Your Event</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body">
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="clientName" name="name" required>
+                            <label for="clientName">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="clientPhone" name="phone" required>
+                            <label for="clientPhone">Phone Number</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <select id="eventType" name="eventType" required>
+                                <option value="">Select Service</option>
+                                <!-- Options will be populated by JavaScript -->
+                            </select>
+                            <label for="eventType">Event Type</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="uniformType" name="uniformType" required>
+                                <option value="">Select Uniform Type</option>
+                                <option value="company">Company Uniform</option>
+                                <option value="catered">Catered Uniform</option>
+                            </select>
+                            <label for="uniformType">Uniform Type</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="date" id="eventDate" name="date" required>
+                            <label for="eventDate">Event Date</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" id="eventTime" name="time" required>
+                            <label for="eventTime">Event Time</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="eventVenue" name="venue" required>
+                        <label for="eventVenue">Venue/Location</label>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <select id="budgetRange" name="budget" required>
+                                <option value="">Select Budget Range</option>
+                                <option value="Under 10,000">Under KES 10,000</option>
+                                <option value="10,000 - 25,000">KES 10,000 - 25,000</option>
+                                <option value="25,000 - 50,000">KES 25,000 - 50,000</option>
+                                <option value="50,000 - 100,000">KES 50,000 - 100,000</option>
+                                <option value="Over 100,000">Over KES 100,000</option>
+                            </select>
+                            <label for="budgetRange">Budget Range</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="guestCount" name="guests" min="1">
+                            <label for="guestCount">Number of Guests</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="eventNotes" name="notes" rows="3"></textarea>
+                        <label for="eventNotes">Additional Notes</label>
+                    </div>
+                    
+                    <div class="price-display" id="priceDisplay" style="display: none;">
+                        <div class="price-info">
+                            <span class="price-label">Estimated Price:</span>
+                            <span class="price-amount" id="priceAmount">KES 0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button type="button" class="btn-secondary" id="modalCancel">Cancel</button>
+                        <button type="submit" class="btn-primary">
+                            <i class="fab fa-whatsapp"></i>
+                            Send to WhatsApp
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div class="lightbox-overlay" id="lightboxOverlay">
+        <div class="lightbox">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-content">
+                <img src="" alt="" id="lightboxImage">
+                <div class="lightbox-caption" id="lightboxCaption"></div>
+            </div>
+            <div class="lightbox-nav">
+                <button class="lightbox-prev" id="lightboxPrev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="lightbox-next" id="lightboxNext">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
